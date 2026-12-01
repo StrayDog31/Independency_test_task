@@ -1,0 +1,1010 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SOUEAST S06</title>
+  <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Onest:wght@400..700&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="./accordion.js" defer></script>
+  <script src="./offer.js" defer></script>
+  <script src="./vehicle.js" defer></script>
+  <script src="./header.js" defer></script>
+  <script src="./stock-gallery.js" defer></script>
+</head>
+
+<body class="min-w-[320px]">
+    <div class="flex min-h-screen flex-col gap-4 bg-page px-[10%] pt-1 pb-8 lg:gap-8 lg:pt-8">
+    
+      <header class="relative z-20 -mx-[6.25%] flex items-center justify-between text-white
+                     lg:mx-0 lg:w-full lg:justify-start lg:gap-[39px]">
+        <a class="flex h-11 w-11 flex-none items-center rounded-sm focus-visible:outline-2
+                  focus-visible:outline-offset-2 focus-visible:outline-brand lg:h-auto lg:w-auto"
+           href="./index.html" aria-label="На главную">
+          <img class="block h-[19px] w-auto lg:h-[38px]" src="./assets/images/logo.svg"
+               alt="" width="67" height="39">
+        </a>
+      
+        <ul class="flex min-w-0 flex-1 list-none items-center justify-between overflow-x-auto p-1 max-lg:hidden">
+          <li class="flex-none rounded-full bg-surface px-4 py-2 font-medium">
+            <a class="flex items-center justify-center gap-2.5 leading-[22px] whitespace-nowrap text-muted no-underline" href="./catalog.html?availability=in-stock">В наличии</a>
+          </li>
+          <li class="flex-none rounded-full bg-surface px-4 py-2 font-medium">
+            <a class="flex items-center justify-center gap-2.5 leading-[22px] whitespace-nowrap text-muted no-underline" href="./credit.html">Автокредит</a>
+          </li>
+          <li class="flex-none rounded-full bg-surface px-4 py-2 font-medium">
+            <a class="flex items-center justify-center gap-2.5 leading-[22px] whitespace-nowrap text-muted no-underline" href="./delivery.html">Trade-in</a>
+          </li>
+          <li class="flex-none rounded-full bg-surface px-4 py-2 font-medium">
+            <a class="flex items-center justify-center gap-2.5 leading-[22px] whitespace-nowrap text-muted no-underline" href="./delivery.html">Контакты</a>
+          </li>
+          <li class="flex-none rounded-full bg-surface px-4 py-2 font-medium">
+            <a class="flex items-center justify-center gap-2.5 leading-[22px] whitespace-nowrap text-muted no-underline" href="tel:+74951202857">
+                <img src="./assets/icons/Phone.svg"
+                         alt="phone" width="20" height="20">
+                    +7 (495) 120-28-57
+            </a>
+          </li>
+          <li class="flex-none rounded-full bg-surface px-4 py-2 font-medium">
+              <span class="flex items-center justify-center gap-2.5 leading-[22px] whitespace-nowrap text-muted no-underline">
+                  <img src="./assets/icons/MapPin.svg"
+                           alt="map" width="20" height="20">
+                  г. Москва, ул Перерва, 19, стр. 3
+              </span>
+          </li>
+        </ul>
+
+        <div id="mobile-header-actions" class="flex items-center lg:hidden">
+          <a class="flex h-11 w-10 items-center justify-end rounded-sm focus-visible:outline-2
+                    focus-visible:outline-offset-2 focus-visible:outline-brand"
+             href="tel:+74951202857" aria-label="Позвонить по номеру +7 (495) 120-28-57">
+            <img class="block size-5" src="./assets/icons/PhoneMobile.svg" alt="" width="20" height="20">
+          </a>
+
+          <details id="mobile-header-menu" class="relative">
+            <summary class="flex h-11 w-10 cursor-pointer list-none items-center justify-end rounded-sm
+                            focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand
+                            [&::-webkit-details-marker]:hidden" aria-label="Меню">
+              <img class="block size-6" src="./assets/icons/Бургер.svg" alt="" width="24" height="24">
+            </summary>
+            <nav class="absolute top-full right-0 mt-1 w-56 max-w-[90vw] rounded-xl bg-surface p-2 shadow-lg"
+                 aria-label="Меню">
+              <ul class="grid list-none gap-1">
+                <li><a class="block rounded-lg px-3 py-2 text-sm text-white no-underline hover:bg-page focus-visible:outline-2 focus-visible:outline-brand"
+                       href="#stock-heading">В наличии</a></li>
+                <li><a class="block rounded-lg px-3 py-2 text-sm text-white no-underline hover:bg-page focus-visible:outline-2 focus-visible:outline-brand"
+                       href="#offer">Автокредит</a></li>
+                <li><a class="block rounded-lg px-3 py-2 text-sm text-white no-underline hover:bg-page focus-visible:outline-2 focus-visible:outline-brand"
+                       href="#trade-in">Trade-in</a></li>
+                <li><a class="block rounded-lg px-3 py-2 text-sm text-white no-underline hover:bg-page focus-visible:outline-2 focus-visible:outline-brand"
+                       href="#footer-contacts">Контакты</a></li>
+              </ul>
+            </nav>
+          </details>
+        </div>
+      </header>
+    
+      <main class="grid min-w-0 grid-cols-1 gap-8">
+          <nav class="-mx-[6.25%] text-sm/5 text-white lg:mx-0 lg:text-base/6" aria-label="Страница автомобиля">
+            <ol class="flex list-none flex-wrap gap-x-2 gap-y-1 lg:gap-x-3">
+              <li class="flex items-center gap-3"><a class="text-white no-underline hover:underline" href="./index.html">Главная</a></li>
+              <li class="flex items-center gap-2 before:size-2 before:shrink-0 before:rounded-full before:bg-brand lg:gap-3"><span aria-current="page">SOUEAST S06</span></li>
+            </ol>
+          </nav>
+
+        <div id="vehicle-overview" class="grid grid-cols-1 gap-6 lg:grid-cols-2">
+          <div class="relative isolate flex aspect-[568/416] min-w-0 items-center justify-center
+                      overflow-hidden rounded-xl bg-[#1c1c1c] lg:aspect-auto lg:min-h-[416px]">
+            <div class="vehicle-pattern-frame pointer-events-none absolute inset-0" aria-hidden="true">
+              <div class="vehicle-pattern absolute">
+                <img class="absolute left-[-35%]
+                            block h-auto max-w-none bg-[#1c1c1c] mix-blend-lighten"
+                     src="./assets/images/Logo2.svg" alt="" width="604" height="305">
+              <img class="absolute top-[68%] left-[107%] w-[135%] rotate-180 -translate-x-1/2 -translate-y-1/2
+                          block h-auto max-w-none bg-[#1c1c1c] mix-blend-lighten"
+                   src="./assets/images/Logo2.svg" alt="" width="604" height="305">
+              <img class="absolute top-[110%] left-[15%] rotate-[-67deg] -translate-x-1/2
+                          block h-auto max-w-none bg-[#1c1c1c] mix-blend-lighten"
+                   src="./assets/images/Logo2.svg" alt="" width="604" height="305">
+              <img class="absolute top-[-50%] left-[90%] rotate-[113deg] -translate-x-1/2 -translate-y-1/2
+                          block h-auto max-w-none bg-[#1c1c1c] mix-blend-lighten"
+                   src="./assets/images/Logo2.svg" alt="" width="604" height="305">
+              </div>
+            </div>
+
+            <img id="vehicle-image" class="relative z-10 block h-auto w-[94%] -translate-y-1.5"
+                 src="./assets/images/car_white.png" alt="Белый SOUEAST S06, вид спереди и сбоку"
+                 width="568" height="300">
+          </div>
+
+          <section class="flex min-w-0 flex-col gap-4 rounded-xl bg-surface px-5 pt-4 pb-5
+                          text-white sm:px-7 lg:min-h-[416px]">
+            <h1 id="product-title" class="text-[32px]/[38px] font-bold max-lg:hidden">SOUEAST S06</h1>
+
+            <dl class="grid grid-cols-2 gap-x-3 gap-y-3 sm:gap-x-6">
+              <div class="relative flex min-h-[50px] flex-col justify-center rounded-xl
+                          bg-[#1c1c1c] py-1 ps-8 pe-1 wrap-anywhere sm:ps-12 sm:pe-2">
+                <dt class="text-xs/5 text-white/65 sm:text-sm/5">
+                  <img class="absolute start-1.5 top-1/2 size-5 -translate-y-1/2 sm:start-2.5 sm:size-7"
+                       src="./assets/icons/Gauge.svg" alt="" width="32" height="32">
+                  Скорость
+                </dt>
+                <dd class="-order-1 text-base/5">210 км/ч</dd>
+              </div>
+              <div class="relative flex min-h-[50px] flex-col justify-center rounded-xl
+                          bg-[#1c1c1c] py-1 ps-8 pe-1 wrap-anywhere sm:ps-12 sm:pe-2">
+                <dt class="text-xs/5 text-white/65 sm:text-sm/5">
+                  <img class="absolute start-1.5 top-1/2 size-5 -translate-y-1/2 sm:start-2.5 sm:size-7"
+                       src="./assets/icons/Timer.svg" alt="" width="32" height="32">
+                  Разгон
+                </dt>
+                <dd class="-order-1 text-base/5">7.9 сек.</dd>
+              </div>
+              <div class="relative flex min-h-[50px] flex-col justify-center rounded-xl
+                          bg-[#1c1c1c] py-1 ps-8 pe-1 wrap-anywhere sm:ps-12 sm:pe-2">
+                <dt class="text-xs/5 text-white/65 sm:text-sm/5">
+                  <img class="absolute start-1.5 top-1/2 size-5 -translate-y-1/2 sm:start-2.5 sm:size-7"
+                       src="./assets/icons/GasCan.svg" alt="" width="32" height="32">
+                  Расход
+                </dt>
+                <dd class="-order-1 text-base/5">9.9 л/100 км</dd>
+              </div>
+              <div class="relative flex min-h-[50px] flex-col justify-center rounded-xl
+                          bg-[#1c1c1c] py-1 ps-8 pe-1 wrap-anywhere sm:ps-12 sm:pe-2">
+                <dt class="text-xs/5 text-white/65 sm:text-sm/5">
+                  <img class="absolute start-1.5 top-1/2 size-5 -translate-y-1/2 sm:start-2.5 sm:size-7"
+                       src="./assets/icons/Lightning.svg" alt="" width="32" height="32">
+                  Мощность
+                </dt>
+                <dd class="-order-1 text-base/5">249 л.с.</dd>
+              </div>
+            </dl>
+
+            <fieldset id="vehicle-colors" class="mt-2 min-w-0 border-0" aria-label="Цвет кузова">
+              <ul class="flex list-none gap-3">
+                <li>
+                  <input class="block h-[23px] w-[50px] cursor-pointer appearance-none rounded-xs bg-[#f0f2fa]
+                                outline-offset-2 checked:outline-2 checked:outline-brand focus-visible:outline-2
+                                focus-visible:outline-brand"
+                         type="radio" name="body-color" value="white" aria-label="Белый" title="Белый"
+                         data-image="./assets/images/car_white.png" checked>
+                </li>
+                <li>
+                  <input class="block h-[23px] w-[50px] cursor-pointer appearance-none rounded-xs bg-[#acacb0]
+                                outline-offset-2 checked:outline-2 checked:outline-brand focus-visible:outline-2
+                                focus-visible:outline-brand"
+                         type="radio" name="body-color" value="gray" aria-label="Серый" title="Серый"
+                         data-image="./assets/images/car_gray.png">
+                </li>
+                <li>
+                  <input class="block h-[23px] w-[50px] cursor-pointer appearance-none rounded-xs bg-[#003432]
+                                outline-offset-2 checked:outline-2 checked:outline-brand focus-visible:outline-2
+                                focus-visible:outline-brand"
+                         type="radio" name="body-color" value="green" aria-label="Зелёный" title="Зелёный"
+                         data-image="./assets/images/car_green.png">
+                </li>
+              </ul>
+            </fieldset>
+
+            <div class="mt-2 grid gap-1">
+              <div class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
+                <p class="text-lg/6 text-white/70"><s>1 408 000 ₽</s></p>
+                <a class="text-sm/6 font-medium text-white underline lg:text-base/6 xl:text-lg/6"
+                   href="#offer">В кредит от 10 928 ₽/мес.</a>
+              </div>
+              <p class="text-[32px]/[38px] font-medium">от 552 000 ₽</p>
+            </div>
+
+            <a class="mt-auto block w-full rounded-xl bg-[#53a089] px-4 py-3 text-center
+                      text-sm/[21px] font-semibold text-white no-underline lg:text-base/[21px]
+                      focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+               href="#offer">Получить предложение</a>
+          </section>
+        </div>
+
+        <ul class="grid min-w-0 snap-x snap-proximity grid-flow-col auto-cols-[min(calc(100%-1rem),18rem)]
+                   list-none gap-4 overflow-x-auto overscroll-x-contain pb-2 text-white
+                   focus-visible:outline-2 focus-visible:outline-brand
+                   lg:grid-flow-row lg:auto-cols-auto lg:grid-cols-3 lg:overflow-visible lg:pb-0"
+            aria-label="Варианты покупки" tabindex="0">
+          <li class="min-w-0 snap-start rounded-xl bg-surface">
+            <label class="relative flex min-h-[72px] cursor-pointer items-center gap-2 px-2.5 py-1.5 sm:gap-3 sm:px-3">
+              <img class="block h-12 w-12 shrink-0 object-contain sm:h-14 sm:w-16 lg:h-12 lg:w-12 xl:h-14 xl:w-16" src="./assets/images/credit.svg"
+                   alt="" width="64" height="56">
+              <span class="min-w-0 flex-1 text-sm/6 wrap-anywhere lg:text-base/6 xl:text-xl/7">
+                <span class="block">Автокредит</span>
+                <span class="block font-medium">- 116 100 ₽</span>
+              </span>
+              <input class="peer sr-only" type="checkbox" checked>
+              <span class="grid size-10 shrink-0 place-items-center rounded-full bg-page text-brand
+                           peer-checked:bg-brand/30 peer-checked:[&>span>span]:bg-brand
+                           peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2"
+                    aria-hidden="true">
+                <span class="grid size-5 place-items-center rounded-full border-2 border-current">
+                  <span class="size-2.5 rounded-full"></span>
+                </span>
+              </span>
+            </label>
+          </li>
+          <li class="min-w-0 snap-start rounded-xl bg-surface">
+            <label class="relative flex min-h-[72px] cursor-pointer items-center gap-2 px-2.5 py-1.5 sm:gap-3 sm:px-3">
+              <img class="block h-12 w-12 shrink-0 object-contain sm:h-14 sm:w-16 lg:h-12 lg:w-12 xl:h-14 xl:w-16" src="./assets/images/govprog.svg"
+                   alt="" width="64" height="56">
+              <span class="min-w-0 flex-1 text-sm/6 wrap-anywhere lg:text-base/6 xl:text-xl/7">
+                <span class="block">Госпрограмма</span>
+                <span class="block font-medium">- 116 100 ₽</span>
+              </span>
+              <input class="peer sr-only" type="checkbox" checked>
+              <span class="grid size-10 shrink-0 place-items-center rounded-full bg-page text-brand
+                           peer-checked:bg-brand/30 peer-checked:[&>span>span]:bg-brand
+                           peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2"
+                    aria-hidden="true">
+                <span class="grid size-5 place-items-center rounded-full border-2 border-current">
+                  <span class="size-2.5 rounded-full"></span>
+                </span>
+              </span>
+            </label>
+          </li>
+          <li id="trade-in" class="min-w-0 snap-start rounded-xl bg-surface">
+            <label class="relative flex min-h-[72px] cursor-pointer items-center gap-2 px-2.5 py-1.5 sm:gap-3 sm:px-3">
+              <img class="block h-12 w-12 shrink-0 object-contain sm:h-14 sm:w-16 lg:h-12 lg:w-12 xl:h-14 xl:w-16" src="./assets/images/tradein.svg"
+                   alt="" width="64" height="56">
+              <span class="min-w-0 flex-1 text-sm/6 wrap-anywhere lg:text-base/6 xl:text-xl/7">
+                <span class="block">Trade-In</span>
+                <span class="block font-medium">- 116 100 ₽</span>
+              </span>
+              <input class="peer sr-only" type="checkbox" checked>
+              <span class="grid size-10 shrink-0 place-items-center rounded-full bg-page text-brand
+                           peer-checked:bg-brand/30 peer-checked:[&>span>span]:bg-brand
+                           peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2"
+                    aria-hidden="true">
+                <span class="grid size-5 place-items-center rounded-full border-2 border-current">
+                  <span class="size-2.5 rounded-full"></span>
+                </span>
+              </span>
+            </label>
+          </li>
+        </ul>
+
+        <section class="grid gap-8 text-white" aria-label="Комплектации и характеристики">
+          <div id="vehicle-tabs" class="grid grid-cols-2 gap-2 sm:gap-6" role="tablist">
+            <button id="configurations-tab" class="min-h-[60px] min-w-0 cursor-pointer rounded-lg border-0 bg-surface px-1 py-3 sm:px-2
+                              text-sm font-medium whitespace-nowrap text-white [font-family:inherit] lg:text-2xl
+                              aria-selected:bg-[#345249] focus-visible:outline-2
+                              focus-visible:outline-offset-2 focus-visible:outline-brand"
+                    type="button" role="tab" aria-selected="true" aria-controls="configurations-panel">
+              Комплектации
+            </button>
+            <button id="characteristics-tab" class="min-h-[60px] min-w-0 cursor-pointer rounded-lg border-0 bg-surface px-1 py-3 sm:px-2
+                              text-sm font-medium whitespace-nowrap text-white [font-family:inherit] lg:text-2xl
+                              aria-selected:bg-[#345249] focus-visible:outline-2
+                              focus-visible:outline-offset-2 focus-visible:outline-brand"
+                    type="button" role="tab" aria-selected="false" aria-controls="characteristics-panel"
+                    tabindex="-1">
+              Характеристики
+            </button>
+          </div>
+
+          <div id="configurations-panel" role="tabpanel" aria-labelledby="configurations-tab" tabindex="0">
+            <div class="grid gap-8">
+              <div class="rounded-3xl bg-surface p-5 text-white">
+                <dl class="flex flex-col">
+                  <dt>2,0 k (231 л.с.) 8AT</dt>
+                  <dd class="font-medium">4 комплектации от 5 249 999 ₽</dd>
+                </dl>
+              </div>
+
+              <section id="product-accordion" class="grid w-full gap-2 text-white"
+                       aria-label="Комплектации">
+                <article class="grid min-w-0 grid-cols-1 rounded-xl bg-[#404040]
+                                lg:grid-cols-[1fr_1fr_0.85fr_1fr_1.2fr] lg:gap-x-3 lg:px-3">
+                  <div class="grid min-w-0 grid-cols-2 items-center gap-x-3 gap-y-2 px-3 py-1
+                              lg:col-start-1 lg:col-span-4 lg:row-start-1 lg:grid-cols-subgrid lg:px-0">
+                    <h2 class="col-span-2 text-sm font-medium lg:col-span-1 lg:text-base xl:text-xl">
+                      <button class="group flex w-full cursor-pointer items-center justify-between gap-3
+                                     rounded-lg border-0 bg-transparent text-left text-white [font:inherit]
+                                     focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+                              id="configuration-toggle-gx" type="button"
+                              aria-expanded="false" aria-controls="configuration-gx">
+                        <span>GX</span>
+                        <svg class="size-5 shrink-0 group-aria-expanded:rotate-180"
+                             width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                          <path d="m5 7.5 5 5 5-5" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                      </button>
+                    </h2>
+                    <div class="col-span-2 flex items-baseline justify-between gap-2 lg:contents">
+                      <p class="text-sm/5 whitespace-nowrap text-white/70 sm:text-base/6 lg:text-center xl:text-xl">
+                        <s>6&nbsp;749&nbsp;999&nbsp;₽</s>
+                      </p>
+                      <p class="text-sm/5 whitespace-nowrap text-brand sm:text-base/6 lg:text-center xl:text-xl">
+                        от&nbsp;5&nbsp;549&nbsp;999&nbsp;₽
+                      </p>
+                    </div>
+                    <p class="col-span-2 lg:col-span-1 lg:whitespace-nowrap lg:text-center xl:text-xl">
+                      от 46 250 ₽/мес.
+                    </p>
+                  </div>
+
+                  <div id="configuration-gx" class="px-3 pt-2 pb-5 lg:col-span-full lg:row-start-2 lg:px-0" role="region">
+                    <h3 class="mb-6 text-base font-medium">Оснащение комплектации «GX»</h3>
+                  </div>
+                  <a class="mx-3 mt-2 mb-3 block rounded-xl bg-brand px-3 py-2 text-center text-sm/5 lg:text-base/5
+                            font-semibold text-white no-underline focus-visible:outline-2
+                            focus-visible:outline-offset-2 focus-visible:outline-brand
+                            lg:col-start-5 lg:row-start-1 lg:mx-0 lg:my-1 lg:self-center"
+                     href="./credit.html">В кредит</a>
+                </article>
+
+                <article class="grid min-w-0 grid-cols-1 rounded-xl bg-[#404040]
+                                lg:grid-cols-[1fr_1fr_0.85fr_1fr_1.2fr] lg:gap-x-3 lg:px-3">
+                  <div class="grid min-w-0 grid-cols-2 items-center gap-x-3 gap-y-2 px-3 py-1
+                              lg:col-start-1 lg:col-span-4 lg:row-start-1 lg:grid-cols-subgrid lg:px-0">
+                    <h2 class="col-span-2 text-sm font-medium lg:col-span-1 lg:text-base xl:text-xl">
+                      <button class="group flex w-full cursor-pointer items-center justify-between gap-3
+                                     rounded-lg border-0 bg-transparent text-left text-white [font:inherit]
+                                     focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+                              id="configuration-toggle-lounge" type="button"
+                              aria-expanded="false" aria-controls="configuration-lounge">
+                        <span>Лаунж (4 места)</span>
+                        <svg class="size-5 shrink-0 group-aria-expanded:rotate-180"
+                             width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                          <path d="m5 7.5 5 5 5-5" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                      </button>
+                    </h2>
+                    <div class="col-span-2 flex items-baseline justify-between gap-2 lg:contents">
+                      <p class="text-sm/5 whitespace-nowrap text-white/70 sm:text-base/6 lg:text-center xl:text-xl">
+                        <s>6&nbsp;749&nbsp;999&nbsp;₽</s>
+                      </p>
+                      <p class="text-sm/5 whitespace-nowrap text-brand sm:text-base/6 lg:text-center xl:text-xl">
+                        от&nbsp;5&nbsp;549&nbsp;999&nbsp;₽
+                      </p>
+                    </div>
+                    <p class="col-span-2 lg:col-span-1 lg:whitespace-nowrap lg:text-center xl:text-xl">
+                      от 46 250 ₽/мес.
+                    </p>
+                  </div>
+
+                  <div id="configuration-lounge" class="px-3 pt-2 pb-5 lg:col-span-full lg:row-start-2 lg:px-0" role="region">
+                    <h3 class="mb-6 text-base font-medium">Оснащение комплектации «Лаунж (4 места)»</h3>
+                  </div>
+                  <a class="mx-3 mt-2 mb-3 block rounded-xl bg-brand px-3 py-2 text-center text-sm/5 lg:text-base/5
+                            font-semibold text-white no-underline focus-visible:outline-2
+                            focus-visible:outline-offset-2 focus-visible:outline-brand
+                            lg:col-start-5 lg:row-start-1 lg:mx-0 lg:my-1 lg:self-center"
+                     href="./credit.html">В кредит</a>
+                </article>
+
+                <article class="grid min-w-0 grid-cols-1 rounded-xl bg-[#404040]
+                                lg:grid-cols-[1fr_1fr_0.85fr_1fr_1.2fr] lg:gap-x-3 lg:px-3">
+                  <div class="grid min-w-0 grid-cols-2 items-center gap-x-3 gap-y-2 px-3 py-1
+                              lg:col-start-1 lg:col-span-4 lg:row-start-1 lg:grid-cols-subgrid lg:px-0">
+                    <h2 class="col-span-2 text-sm font-medium lg:col-span-1 lg:text-base xl:text-xl">
+                      <button class="group flex w-full cursor-pointer items-center justify-between gap-3
+                                     rounded-lg border-0 bg-transparent text-left text-white [font:inherit]
+                                     focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+                              id="configuration-toggle-gt" type="button"
+                              aria-expanded="true" aria-controls="configuration-gt">
+                        <span>GT</span>
+                        <svg class="size-5 shrink-0 group-aria-expanded:rotate-180"
+                             width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                          <path d="m5 7.5 5 5 5-5" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                      </button>
+                    </h2>
+                    <div class="col-span-2 flex items-baseline justify-between gap-2 lg:contents">
+                      <p class="text-sm/5 whitespace-nowrap text-white/70 sm:text-base/6 lg:text-center xl:text-xl">
+                        <s>6&nbsp;749&nbsp;999&nbsp;₽</s>
+                      </p>
+                      <p class="text-sm/5 whitespace-nowrap text-brand sm:text-base/6 lg:text-center xl:text-xl">
+                        от&nbsp;5&nbsp;549&nbsp;999&nbsp;₽
+                      </p>
+                    </div>
+                    <p class="col-span-2 lg:col-span-1 lg:whitespace-nowrap lg:text-center xl:text-xl">
+                      от 46 250 ₽/мес.
+                    </p>
+                  </div>
+
+                  <div id="configuration-gt" class="px-3 pt-2 pb-5 lg:col-span-full lg:row-start-2 lg:px-0" role="region">
+                    <h3 class="mb-6 text-base font-medium">Оснащение комплектации «GT»</h3>
+                    <div class="grid grid-cols-1 gap-x-3 gap-y-2 text-xs leading-4 md:grid-cols-3" data-equipment>
+                      <div>
+                        <h4 class="mb-4 text-xs font-medium">Интерьер</h4>
+                        <ul class="list-disc pl-3">
+                          <li>7 мест</li>
+                          <li>Рулевое колесо с обогревом</li>
+                          <li>Датчики PM2,5</li>
+                          <li>Атмосферная смарт-подсветка салона</li>
+                          <li>Электрическая регулировка сиденья пассажира в 4 направлениях</li>
+                          <li>Салонное зеркало заднего вида с автоматическим затемнением</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <h4 class="mb-4 text-xs font-medium">Экстерьер</h4>
+                        <ul class="list-disc pl-3">
+                          <li>Шины 225/55 R18</li>
+                          <li>Светодиодные дневные ходовые огни</li>
+                          <li>Лобовое стекло с подогревом и звукоизоляцией</li>
+                          <li>Заднее стекло с подогревом</li>
+                          <li>Тонированные стекла второго и третьего рядов</li>
+                          <li>Секционная панорамная крыша</li>
+                          <li>Сдвижные двери с электроприводом</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <h4 class="mb-4 text-xs font-medium">Освещение</h4>
+                        <ul class="list-disc pl-3">
+                          <li>Светодиодные фары (регулировка высоты + сигнализация о включенных фарах + функция «Проводи меня домой»)</li>
+                          <li>Головное освещение с функцией приветствия + система адаптивного управления дальним светом фар (ADB)</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <h4 class="mb-4 text-xs font-medium">Комфорт</h4>
+                        <ul class="list-disc pl-3">
+                          <li>Боковые зеркала с функцией складывания и подогревом</li>
+                          <li>Датчик дождя</li>
+                          <li>Трехзонная система климат-контроля</li>
+                          <li>Электрический стояночный тормоз (EPB) с функцией автоматического удержания (Auto Hold)</li>
+                          <li>Ассистент удержания в полосе (LKA)</li>
+                          <li>Память положения боковых зеркал заднего вида + наклон боковых зеркал заднего вида при включении заднего хода</li>
+                          <li>Электропривод двери багажника с бесконтактным доступом</li>
+                          <li>Подстаканник в центральном подлокотнике переднего ряда с функцией подогрева и охлаждения</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <h4 class="mb-4 text-xs font-medium">Экстерьер</h4>
+                        <ul class="list-disc pl-3">
+                          <li>Сиденье водителя с вентиляцией и подогревом</li>
+                          <li>Сиденье переднего пассажира с вентиляцией и подогревом</li>
+                          <li>Сиденья второго ряда с вентиляцией, подогревом и функцией массажа</li>
+                          <li>Ручная регулировка сидений второго ряда в 2 направлениях (вперед и назад)</li>
+                          <li>Электропривод регулировки спинки сидений в 2 направлениях</li>
+                          <li>Электропривод регулировки подножки в 2 направлениях</li>
+                          <li>Сиденья третьего ряда с ручной регулировкой в 4 направлениях</li>
+                          <li>Подголовники передних сидений с ручной регулировкой в 2 направлениях</li>
+                          <li>Подголовники сидений второго ряда с ручной регулировкой в 4 направлениях</li>
+                          <li>Подголовники сидений третьего ряда с ручной регулировкой в 2 направлениях</li>
+                          <li>Сиденья третьего ряда, складывающиеся в соотношении 40/60</li>
+                          <li>Подножки второго ряда с подсветкой и функцией приветствия</li>
+                          <li>Электропривод регулировки сиденья водителя в 12 направлениях</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <h4 class="mb-4 text-xs font-medium">Освещение</h4>
+                        <ul class="list-disc pl-3">
+                          <li>Светодиодные фары (регулировка высоты + сигнализация о включенных фарах + функция «Проводи меня домой»)</li>
+                          <li>Головное освещение с функцией приветствия + система адаптивного управления дальним светом фар (ADB)</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <a class="mx-3 mt-2 mb-3 block rounded-xl bg-brand px-3 py-2 text-center text-sm/5 lg:text-base/5
+                            font-semibold text-white no-underline focus-visible:outline-2
+                            focus-visible:outline-offset-2 focus-visible:outline-brand
+                            lg:col-start-5 lg:row-start-1 lg:mx-0 lg:my-1 lg:self-center"
+                     href="./credit.html">В кредит</a>
+                </article>
+              </section>
+            </div>
+          </div>
+
+          <div id="characteristics-panel" role="tabpanel" tabindex="0" hidden>
+            <table class="w-full table-fixed border-collapse text-sm/6 text-white/80 wrap-anywhere sm:text-xl/6">
+              <thead>
+                <tr class="align-top">
+                  <th scope="col" class="w-[54%] pb-4 pe-3 text-left font-medium sm:w-[58%]">Характеристика</th>
+                  <th scope="col" class="w-[46%] pb-4 text-right font-medium sm:w-[42%]">2,0 л (231 л.с.) 8AT</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="border-b border-white/25 align-top">
+                  <th scope="row" class="py-3 pe-3 text-left font-normal">Длина</th>
+                  <td class="py-3 text-right">5212</td>
+                </tr>
+                <tr class="border-b border-white/25 align-top">
+                  <th scope="row" class="py-3 pe-3 text-left font-normal">Ширина</th>
+                  <td class="py-3 text-right">1893</td>
+                </tr>
+                <tr class="border-b border-white/25 align-top">
+                  <th scope="row" class="py-3 pe-3 text-left font-normal">Высота</th>
+                  <td class="py-3 text-right">1823</td>
+                </tr>
+                <tr class="border-b border-white/25 align-top">
+                  <th scope="row" class="py-3 pe-3 text-left font-normal">Колесная база, мм</th>
+                  <td class="py-3 text-right">3070</td>
+                </tr>
+                <tr class="border-b border-white/25 align-top">
+                  <th scope="row" class="py-3 pe-3 text-left font-normal">Передняя колея колес, мм</th>
+                  <td class="py-3 text-right">1628</td>
+                </tr>
+                <tr class="border-b border-white/25 align-top">
+                  <th scope="row" class="py-3 pe-3 text-left font-normal">Задняя колея колес, мм</th>
+                  <td class="py-3 text-right">1638</td>
+                </tr>
+                <tr class="border-b border-white/25 align-top">
+                  <th scope="row" class="py-3 pe-3 text-left font-normal">Минимальный объем багажного отделения, л</th>
+                  <td class="py-3 text-right">516</td>
+                </tr>
+                <tr class="border-b border-white/25 align-top">
+                  <th scope="row" class="py-3 pe-3 text-left font-normal">Объем топливного бака, л</th>
+                  <td class="py-3 text-right">65</td>
+                </tr>
+                <tr class="border-b border-white/25 align-top">
+                  <th scope="row" class="py-3 pe-3 text-left font-normal">Передняя подвеска</th>
+                  <td class="py-3 text-right">Независимая, типа McPherson</td>
+                </tr>
+                <tr class="border-b border-white/25 align-top">
+                  <th scope="row" class="py-3 pe-3 text-left font-normal">Задняя подвеска</th>
+                  <td class="py-3 text-right">Многорычажная</td>
+                </tr>
+                <tr class="border-b border-white/25 align-top">
+                  <th scope="row" class="py-3 pe-3 text-left font-normal">Объем двигателя, л</th>
+                  <td class="py-3 text-right">2</td>
+                </tr>
+                <tr class="border-b border-white/25 align-top">
+                  <th scope="row" class="py-3 pe-3 text-left font-normal">Рабочий объем двигателя, см³</th>
+                  <td class="py-3 text-right">1991</td>
+                </tr>
+                <tr class="border-b border-white/25 align-top">
+                  <th scope="row" class="py-3 pe-3 text-left font-normal">Тип двигателя</th>
+                  <td class="py-3 text-right">Бензин</td>
+                </tr>
+                <tr class="border-b border-white/25 align-top">
+                  <th scope="row" class="py-3 pe-3 text-left font-normal">Коробка передач</th>
+                  <td class="py-3 text-right">Автоматическая</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="grid gap-4 text-white">
+          <h1 id="stock-heading" class="text-2xl font-bold tracking-wider uppercase sm:text-[30px]/[1.1]">
+            SOUEAST S06 в наличии
+          </h1>
+          <ul class="grid grid-cols-1 list-none gap-6 sm:grid-cols-2 xl:grid-cols-4">
+            <li class="min-w-0">
+              <article class="flex h-full flex-col overflow-hidden rounded-xl bg-surface">
+                <div class="relative aspect-[272/141] touch-pan-y overflow-hidden"
+                     data-stock-gallery style="--stock-photo-index: 0">
+                  <img class="block size-full object-cover" src="./assets/images/car1.png"
+                       alt="SOUEAST S06 в ракурсе спереди и сбоку" width="272" height="141" loading="lazy" draggable="false">
+                  <div class="absolute inset-x-0 bottom-0 grid grid-cols-4" role="group"
+                       aria-label="Выбор фотографии автомобиля" data-stock-gallery-controls>
+                    <span class="pointer-events-none absolute inset-x-0 bottom-0 h-1.5 bg-black/20" aria-hidden="true"></span>
+                    <span class="pointer-events-none absolute bottom-0 left-0 h-1.5 w-1/4 bg-[#53a089]
+                                 translate-x-[calc(100%*var(--stock-photo-index))] transition-transform duration-200
+                                 motion-reduce:transition-none"
+                          data-stock-gallery-indicator aria-hidden="true"></span>
+                    <button class="relative h-7 cursor-pointer rounded-sm border-0 bg-transparent
+                                   hover:bg-black/15 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand"
+                            type="button"
+                            aria-pressed="true"></button>
+                    <button class="relative h-7 cursor-pointer rounded-sm border-0 bg-transparent
+                                   hover:bg-black/15 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand"
+                            type="button"
+                            aria-pressed="false"></button>
+                    <button class="relative h-7 cursor-pointer rounded-sm border-0 bg-transparent
+                                   hover:bg-black/15 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand"
+                            type="button"
+                            aria-pressed="false"></button>
+                    <button class="relative h-7 cursor-pointer rounded-sm border-0 bg-transparent
+                                   hover:bg-black/15 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand"
+                            type="button"
+                            aria-pressed="false"></button>
+                  </div>
+                </div>
+
+                <div class="flex flex-1 flex-col px-3 pt-4 pb-5">
+                  <h3 class="text-[1.75rem]/[1.15] font-bold">SOUEAST S06</h3>
+                  <p class="mt-2 text-base text-muted">1.5 л. 177 л.с. Роботизированная</p>
+                  <p class="mt-3 text-2xl font-bold">от 1 599 000 руб</p>
+                  <a class="mt-1 self-start text-sm font-medium text-white underline"
+                     href="./credit.html">В кредит от 10 928 ₽/мес.</a>
+                  <div class="mt-auto pt-6">
+                    <a class="block rounded-xl bg-[#53a089] px-3 py-3.5 text-center
+                              text-sm/[18px] font-semibold text-white no-underline lg:text-base/[18px]"
+                       href="./credit.html">Купить в кредит</a>
+                  </div>
+                </div>
+              </article>
+            </li>
+
+            <li class="min-w-0">
+              <article class="flex h-full flex-col overflow-hidden rounded-xl bg-surface">
+                <div class="relative aspect-[272/141] touch-pan-y overflow-hidden"
+                     data-stock-gallery style="--stock-photo-index: 1">
+                  <img class="block size-full object-cover" src="./assets/images/car2.png"
+                       alt="SOUEAST S06, вид спереди" width="272" height="141" loading="lazy" draggable="false">
+                  <div class="absolute inset-x-0 bottom-0 grid grid-cols-4" role="group"
+                       aria-label="Выбор фотографии автомобиля" data-stock-gallery-controls>
+                    <span class="pointer-events-none absolute inset-x-0 bottom-0 h-1.5 bg-black/20" aria-hidden="true"></span>
+                    <span class="pointer-events-none absolute bottom-0 left-0 h-1.5 w-1/4 bg-[#53a089]
+                                 translate-x-[calc(100%*var(--stock-photo-index))] transition-transform duration-200
+                                 motion-reduce:transition-none"
+                          data-stock-gallery-indicator aria-hidden="true"></span>
+                    <button class="relative h-7 cursor-pointer rounded-sm border-0 bg-transparent
+                                   hover:bg-black/15 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand"
+                            type="button"
+                            aria-pressed="false"></button>
+                    <button class="relative h-7 cursor-pointer rounded-sm border-0 bg-transparent
+                                   hover:bg-black/15 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand"
+                            type="button"
+                            aria-pressed="true"></button>
+                    <button class="relative h-7 cursor-pointer rounded-sm border-0 bg-transparent
+                                   hover:bg-black/15 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand"
+                            type="button"
+                            aria-pressed="false"></button>
+                    <button class="relative h-7 cursor-pointer rounded-sm border-0 bg-transparent
+                                   hover:bg-black/15 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand"
+                            type="button"
+                            aria-pressed="false"></button>
+                  </div>
+                </div>
+
+                <div class="flex flex-1 flex-col px-3 pt-4 pb-5">
+                  <h3 class="text-[1.75rem]/[1.15] font-bold">SOUEAST S06</h3>
+                  <p class="mt-2 text-base text-muted">1.5 л. 177 л.с. Роботизированная</p>
+                  <p class="mt-3 text-2xl font-bold">от 1 599 000 руб</p>
+                  <a class="mt-1 self-start text-sm font-medium text-white underline"
+                     href="./credit.html">В кредит от 10 928 ₽/мес.</a>
+                  <div class="mt-auto pt-6">
+                    <a class="block rounded-xl bg-[#53a089] px-3 py-3.5 text-center
+                              text-sm/[18px] font-semibold text-white no-underline lg:text-base/[18px]"
+                       href="./credit.html">Купить в кредит</a>
+                  </div>
+                </div>
+              </article>
+            </li>
+
+            <li class="min-w-0">
+              <article class="flex h-full flex-col overflow-hidden rounded-xl bg-surface">
+                <div class="relative aspect-[272/141] touch-pan-y overflow-hidden"
+                     data-stock-gallery style="--stock-photo-index: 2">
+                  <img class="block size-full object-cover" src="./assets/images/car3.png"
+                       alt="SOUEAST S06, вид сзади и сбоку" width="272" height="141" loading="lazy" draggable="false">
+                  <div class="absolute inset-x-0 bottom-0 grid grid-cols-4" role="group"
+                       aria-label="Выбор фотографии автомобиля" data-stock-gallery-controls>
+                    <span class="pointer-events-none absolute inset-x-0 bottom-0 h-1.5 bg-black/20" aria-hidden="true"></span>
+                    <span class="pointer-events-none absolute bottom-0 left-0 h-1.5 w-1/4 bg-[#53a089]
+                                 translate-x-[calc(100%*var(--stock-photo-index))] transition-transform duration-200
+                                 motion-reduce:transition-none"
+                          data-stock-gallery-indicator aria-hidden="true"></span>
+                    <button class="relative h-7 cursor-pointer rounded-sm border-0 bg-transparent
+                                   hover:bg-black/15 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand"
+                            type="button"
+                            aria-pressed="false"></button>
+                    <button class="relative h-7 cursor-pointer rounded-sm border-0 bg-transparent
+                                   hover:bg-black/15 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand"
+                            type="button"
+                            aria-pressed="false"></button>
+                    <button class="relative h-7 cursor-pointer rounded-sm border-0 bg-transparent
+                                   hover:bg-black/15 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand"
+                            type="button"
+                            aria-pressed="true"></button>
+                    <button class="relative h-7 cursor-pointer rounded-sm border-0 bg-transparent
+                                   hover:bg-black/15 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand"
+                            type="button"
+                            aria-pressed="false"></button>
+                  </div>
+                </div>
+
+                <div class="flex flex-1 flex-col px-3 pt-4 pb-5">
+                  <h3 class="text-[1.75rem]/[1.15] font-bold">SOUEAST S06</h3>
+                  <p class="mt-2 text-base text-muted">1.5 л. 177 л.с. Роботизированная</p>
+                  <p class="mt-3 text-2xl font-bold">от 1 599 000 руб</p>
+                  <a class="mt-1 self-start text-sm font-medium text-white underline"
+                     href="./credit.html">В кредит от 10 928 ₽/мес.</a>
+                  <div class="mt-auto pt-6">
+                    <a class="block rounded-xl bg-[#53a089] px-3 py-3.5 text-center
+                              text-sm/[18px] font-semibold text-white no-underline lg:text-base/[18px]"
+                       href="./credit.html">Купить в кредит</a>
+                  </div>
+                </div>
+              </article>
+            </li>
+
+            <li class="min-w-0">
+              <article class="flex h-full flex-col overflow-hidden rounded-xl bg-surface">
+                <div class="relative aspect-[272/141] touch-pan-y overflow-hidden"
+                     data-stock-gallery style="--stock-photo-index: 3">
+                  <img class="block size-full object-cover" src="./assets/images/car4.png"
+                       alt="Салон SOUEAST S06" width="272" height="141" loading="lazy" draggable="false">
+                  <div class="absolute inset-x-0 bottom-0 grid grid-cols-4" role="group"
+                       aria-label="Выбор фотографии автомобиля" data-stock-gallery-controls>
+                    <span class="pointer-events-none absolute inset-x-0 bottom-0 h-1.5 bg-black/20" aria-hidden="true"></span>
+                    <span class="pointer-events-none absolute bottom-0 left-0 h-1.5 w-1/4 bg-[#53a089]
+                                 translate-x-[calc(100%*var(--stock-photo-index))] transition-transform duration-200
+                                 motion-reduce:transition-none"
+                          data-stock-gallery-indicator aria-hidden="true"></span>
+                    <button class="relative h-7 cursor-pointer rounded-sm border-0 bg-transparent
+                                   hover:bg-black/15 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand"
+                            type="button"
+                            aria-pressed="false"></button>
+                    <button class="relative h-7 cursor-pointer rounded-sm border-0 bg-transparent
+                                   hover:bg-black/15 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand"
+                            type="button"
+                            aria-pressed="false"></button>
+                    <button class="relative h-7 cursor-pointer rounded-sm border-0 bg-transparent
+                                   hover:bg-black/15 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand"
+                            type="button"
+                            aria-pressed="false"></button>
+                    <button class="relative h-7 cursor-pointer rounded-sm border-0 bg-transparent
+                                   hover:bg-black/15 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand"
+                            type="button"
+                            aria-pressed="true"></button>
+                  </div>
+                </div>
+
+                <div class="flex flex-1 flex-col px-3 pt-4 pb-5">
+                  <h3 class="text-[1.75rem]/[1.15] font-bold">SOUEAST S06</h3>
+                  <p class="mt-2 text-base text-muted">1.5 л. 177 л.с. Роботизированная</p>
+                  <p class="mt-3 text-2xl font-bold">от 1 599 000 руб</p>
+                  <a class="mt-1 self-start text-sm font-medium text-white underline"
+                     href="./credit.html">В кредит от 10 928 ₽/мес.</a>
+                  <div class="mt-auto pt-6">
+                    <a class="block rounded-xl bg-[#53a089] px-3 py-3.5 text-center
+                              text-sm/[18px] font-semibold text-white no-underline lg:text-base/[18px]"
+                       href="./credit.html">Купить в кредит</a>
+                  </div>
+                </div>
+              </article>
+            </li>
+          </ul>
+        </section>
+
+        <section id="offer" class="grid gap-6 text-white">
+          <h2 id="offer-heading" class="text-2xl font-bold tracking-wider uppercase sm:text-[30px]/[1.1]">
+            Оставьте заявку
+          </h2>
+
+          <div class="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,10fr)_minmax(0,7fr)]">
+            <form id="offer-form" class="min-w-0 rounded-2xl bg-surface p-5 sm:p-7" method="post">
+              <h3 class="text-2xl/[1.2] font-semibold sm:text-[28px]/[34px]">
+                Рассчитаем покупку под ваш бюджет
+              </h3>
+              <p class="mt-3.5 text-base/[22px] sm:text-lg/[22px]">
+                Подберем автомобиль, рассчитаем кредит, оценим ваш автомобиль в трейд-ин и ответим на все вопросы.
+              </p>
+
+              <div class="mt-6 grid gap-4">
+                <label class="sr-only" for="offer-name">ФИО</label>
+                <input id="offer-name" class="h-[52px] w-full rounded-xl border-0 bg-page px-5
+                       text-base text-white [font-family:inherit] placeholder:text-white/65
+                       focus-visible:outline-2 focus-visible:outline-brand"
+                       type="text" autocomplete="name" placeholder="ФИО" required>
+
+                <label class="sr-only" for="offer-phone">Ваш номер телефона</label>
+                <input id="offer-phone" class="h-[52px] w-full rounded-xl border-0 bg-page px-5
+                       text-base text-white [font-family:inherit] placeholder:text-white/65
+                       focus-visible:outline-2 focus-visible:outline-brand"
+                       type="tel" autocomplete="tel" placeholder="Ваш номер телефона" required>
+              </div>
+
+              <label class="mt-7 flex cursor-pointer items-start gap-2 text-sm leading-5">
+                <input class="size-5 shrink-0 cursor-pointer accent-brand focus-visible:outline-2
+                       focus-visible:outline-offset-2 focus-visible:outline-brand"
+                       type="checkbox" required>
+                <span>Я согласен с политикой обработки персональных данных</span>
+              </label>
+
+              <div class="mt-7">
+                <button class="min-h-[54px] w-full cursor-pointer rounded-[20px] border-0 bg-[#53a089]
+                               px-4 py-3 text-center text-sm/[22px] font-semibold text-white lg:text-lg/[22px]
+                               [font-family:inherit] focus-visible:outline-2 focus-visible:outline-offset-2
+                               focus-visible:outline-brand"
+                        type="submit">Получить предложение</button>
+                <p id="offer-status" class="text-sm leading-5 [&:not(:empty)]:mt-3" role="status"></p>
+              </div>
+            </form>
+
+            <div class="relative isolate flex flex-col items-start overflow-hidden rounded-2xl
+                        bg-surface px-6 pt-6 sm:px-10 sm:pt-8">
+              <p class="relative z-10 inline-block rounded-xl bg-[#49b5a7] px-4 py-3 text-xl/7
+                        font-medium sm:text-2xl/7">С нами выгодно!</p>
+              <img class="mt-2 mb-4 block h-auto w-[min(100%,402px)] self-end
+                          lg:absolute lg:right-0 lg:bottom-4 lg:m-0"
+                   src="./assets/images/СнамиВыгодно.png" alt=""
+                   width="402" height="323" loading="lazy">
+            </div>
+          </div>
+        </section>
+
+        <section id="partner-banks" class="grid gap-8 text-white">
+          <h2 id="partner-banks-heading" class="text-2xl font-bold tracking-wider uppercase sm:text-[30px]/[1.1]">
+            Банки-партнёры
+          </h2>
+          <div class="grid min-w-0 snap-x snap-proximity grid-flow-col auto-cols-[min(72%,13rem)]
+                      gap-3 overflow-x-auto overscroll-x-contain pb-2 focus-visible:outline-2
+                      focus-visible:outline-brand lg:grid-flow-row lg:auto-cols-auto lg:grid-cols-1
+                      lg:gap-6 lg:overflow-visible lg:pb-0" role="region"
+               aria-label="Банкои-партнёры" tabindex="0">
+            <div class="contents lg:grid lg:gap-6 lg:grid-cols-5">
+              <div class="flex h-20 min-w-0 snap-start items-center justify-center rounded-xl bg-surface px-3">
+                <img class="block h-auto max-h-11 max-w-full object-contain"
+                     src="./assets/banks/vtb.svg" alt="ВТБ"
+                     width="112" height="40" loading="lazy">
+              </div>
+              <div class="flex h-20 min-w-0 snap-start items-center justify-center rounded-xl bg-surface px-3">
+                <img class="block h-auto max-h-11 max-w-full object-contain"
+                     src="./assets/banks/absolut-bank-logo-rus 1.svg" alt="Абсолют Банк"
+                     width="133" height="40" loading="lazy">
+              </div>
+              <div class="flex h-20 min-w-0 snap-start items-center justify-center rounded-xl bg-surface px-3">
+                <div class="aspect-[175/50] w-36 max-w-full overflow-hidden">
+                  <img class="block h-auto w-[171.43%] max-w-none brightness-0 invert"
+                       src="./assets/banks/sberbank-logo.svg" alt="Сбер"
+                       width="300" height="50" loading="lazy">
+                </div>
+              </div>
+              <div class="flex h-20 min-w-0 snap-start items-center justify-center rounded-xl bg-surface px-3">
+                <img class="block h-auto max-h-11 max-w-full object-contain"
+                     src="./assets/banks/gazprombank-logo-rus 1.svg" alt="Газпромбанк"
+                     width="190" height="40" loading="lazy">
+              </div>
+              <div class="flex h-20 min-w-0 snap-start items-center justify-center rounded-xl bg-surface px-3">
+                <img class="block h-auto max-h-11 max-w-full object-contain"
+                     src="./assets/banks/Логотип_Росбанк_2022 1.svg" alt="Росбанк"
+                     width="167" height="40" loading="lazy">
+              </div>
+            </div>
+
+            <div class="contents lg:grid lg:gap-6 lg:grid-cols-[1.47fr_1fr_1fr_0.71fr]">
+              <div class="flex h-20 min-w-0 snap-start items-center justify-center rounded-xl bg-surface px-3">
+                <img class="block h-auto max-h-11 max-w-full object-contain"
+                     src="./assets/banks/sovcombank-logo-rus 1.svg" alt="Совкомбанк"
+                     width="310" height="40" loading="lazy">
+              </div>
+              <div class="flex h-20 min-w-0 snap-start items-center justify-center rounded-xl bg-surface px-3">
+                <img class="block h-auto max-h-11 max-w-full object-contain"
+                     src="./assets/banks/alfabank-logo-rus 1.svg" alt="Альфа-Банк"
+                     width="198" height="40" loading="lazy">
+              </div>
+              <div class="flex h-20 min-w-0 snap-start items-center justify-center rounded-xl bg-surface px-3">
+                <img class="block h-auto max-h-11 max-w-full object-contain"
+                     src="./assets/banks/otp-bank-logo-rus 1.svg" alt="ОТП Банк"
+                     width="200" height="40" loading="lazy">
+              </div>
+              <div class="flex h-20 min-w-0 snap-start items-center justify-center rounded-xl bg-surface px-3">
+                <img class="block h-auto max-h-11 max-w-full object-contain"
+                     src="./assets/banks/t-bank-logo-ru 1.svg" alt="Т-Банк"
+                     width="130" height="40" loading="lazy">
+              </div>
+            </div>
+
+            <div class="contents lg:grid lg:gap-6 lg:grid-cols-[1fr_1fr_0.92fr]">
+              <div class="flex h-20 min-w-0 snap-start items-center justify-center rounded-xl bg-surface px-3">
+                <img class="block h-auto max-h-11 max-w-full object-contain"
+                     src="./assets/banks/logo (14) 1.svg" alt="Экспобанк"
+                     width="269" height="30" loading="lazy">
+              </div>
+              <div class="flex h-20 min-w-0 snap-start items-center justify-center rounded-xl bg-surface px-3">
+                <img class="block h-auto max-h-11 max-w-full object-contain"
+                     src="./assets/banks/main-logo 1.svg" alt="Банк Зенит"
+                     width="120" height="37" loading="lazy">
+              </div>
+              <div class="flex h-20 min-w-0 snap-start items-center justify-center rounded-xl bg-surface px-3">
+                <img class="block h-auto max-h-11 max-w-full object-contain"
+                     src="./assets/banks/lokobank.svg" alt="Локо-Банк"
+                     width="147" height="39" loading="lazy">
+              </div>
+            </div>
+
+            <div class="contents lg:grid lg:gap-6 lg:grid-cols-2 lg:gap-x-11">
+              <div class="flex h-20 min-w-0 snap-start items-center justify-center rounded-xl bg-surface px-3">
+                <img class="block h-auto max-h-11 max-w-full object-contain"
+                     src="./assets/banks/bystrobank-1669936459-logotic-brand 1.svg" alt="БыстроБанк"
+                     width="253" height="44" loading="lazy">
+              </div>
+              <div class="flex h-20 min-w-0 snap-start items-center justify-center rounded-xl bg-surface px-3">
+                <img class="block h-auto max-h-11 max-w-full object-contain"
+                     src="./assets/banks/pskb-1669939792-logotic-brand 1.svg" alt="ПримСоцБанк"
+                     width="233" height="38" loading="lazy">
+              </div>
+            </div>
+
+            <div class="contents lg:grid lg:gap-6 lg:grid-cols-3 lg:gap-x-7">
+              <div class="flex h-20 min-w-0 snap-start items-center justify-center rounded-xl bg-surface px-3">
+                <img class="block h-auto max-h-11 max-w-full object-contain"
+                     src="./assets/banks/_РЎР»РѕР№_1.svg" alt="Уралсиб"
+                     width="203" height="39" loading="lazy">
+              </div>
+              <div class="flex h-20 min-w-0 snap-start items-center justify-center rounded-xl bg-surface px-3">
+                <img class="block h-auto max-h-11 max-w-full object-contain"
+                     src="./assets/banks/atb.svg" alt="АТБ"
+                     width="106" height="37" loading="lazy">
+              </div>
+              <div class="flex h-20 min-w-0 snap-start items-center justify-center rounded-xl bg-surface px-3">
+                <img class="block h-auto max-h-11 max-w-full object-contain"
+                     src="./assets/banks/keb-logo-ru 1.svg" alt="Кредит Европа Банк"
+                     width="297" height="35" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="car-sales" class="grid grid-cols-1 gap-6 text-white
+                        lg:grid-cols-[minmax(0,2.08fr)_minmax(0,1fr)]">
+          <div class="min-w-0 rounded-[20px] bg-surface p-5 pt-6 lg:min-h-[362px]">
+            <h2 id="car-sales-heading" class="text-xl/[1.15] font-bold tracking-wider uppercase sm:text-2xl/[1.15]">
+              <span class="xl:block">Продажа новых и подержанных</span>
+              автомобилей в Москве
+            </h2>
+            <p class="mt-5 text-base/5">
+              Автосалон предлагает купить новые автомобили и авто в Москве с прозрачными условиями сделки
+              и официальной проверкой транспортных средств. В каталоге представлены популярные модели
+              различных брендов — от компактных городских автомобилей и экономичных седанов до современных
+              кроссоверов, внедорожников и семейных минивэнов. Каждый автомобиль проходит комплексную
+              техническую диагностику, проверку юридической чистоты, анализ истории эксплуатации и
+              предпродажную подготовку. Благодаря этому покупатели могут подобрать надежный автомобиль
+              для повседневной езды по городу, поездок на дальние расстояния или коммерческого использования.
+            </p>
+          </div>
+
+          <div class="relative aspect-square min-w-0 overflow-hidden rounded-[20px] lg:aspect-auto">
+            <img class="absolute inset-0 block size-full object-cover" src="./assets/images/speed.png"
+                 alt="Тахометр автомобиля с зелёной подсветкой" width="549" height="543" loading="lazy">
+          </div>
+        </section>
+
+      </main>
+    </div>
+
+    <footer id="site-footer" class="relative isolate overflow-hidden border-0 border-b-[9px] border-solid
+                   border-white/[0.12] bg-surface px-5 pt-7 pb-7 text-white sm:px-8">
+      <img class="pointer-events-none absolute top-0 right-[14px] block h-auto w-[min(100%,604px)]"
+           src="./assets/images/Logo2.svg" alt="" width="604" height="305">
+
+      <div class="relative z-10 px-[10%]">
+        <div class="flex flex-wrap items-center gap-x-5 gap-y-3">
+          <a class="shrink-0 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand max-lg:hidden"
+             href="./index.html" aria-label="На главную">
+            <img class="block h-[43px] w-auto" src="./assets/images/logo.svg" alt="" width="67" height="39">
+          </a>
+
+          <nav class="w-full sm:max-w-sm lg:w-auto lg:max-w-none" aria-label="Навигация в подвале">
+            <ul class="grid grid-cols-2 list-none gap-2 lg:flex lg:flex-wrap lg:gap-4">
+              <li><a class="block rounded-full bg-[#1c1c1c] px-2 py-2 text-center text-sm leading-[22px] font-medium sm:px-4 lg:text-base
+                            text-brand no-underline hover:underline" href="#stock-heading">В наличии</a></li>
+              <li><a class="block rounded-full bg-[#1c1c1c] px-2 py-2 text-center text-sm leading-[22px] font-medium sm:px-4 lg:text-base
+                            text-brand no-underline hover:underline" href="#offer">Автокредит</a></li>
+              <li><a class="block rounded-full bg-[#1c1c1c] px-2 py-2 text-center text-sm leading-[22px] font-medium sm:px-4 lg:text-base
+                            text-brand no-underline hover:underline" href="#trade-in">Trade-in</a></li>
+              <li><a class="block rounded-full bg-[#1c1c1c] px-2 py-2 text-center text-sm leading-[22px] font-medium sm:px-4 lg:text-base
+                            text-brand no-underline hover:underline" href="#footer-contacts">Контакты</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="mt-9 grid max-w-[71rem] gap-3 text-xs/[17px]">
+          <p class="text-white/50">Все права защищены</p>
+          <p id="footer-contacts" class="text-white/50">
+            ООО Ведьмин дом, вл. 24, корп.3 ОГРН 11769520105554480 ИНН <span class="underline">6950207759</span>
+          </p>
+          <p>
+            Производитель сохраняет за собой исключительное право в любое время вносить дополнения, изменения,
+            обновления в информацию о параметрах продукта, конфигурации, материалы, цвета и в другую информацию
+            о транспортном средстве без предварительного уведомления. Приобретение любой продукции осуществляется
+            в соответствии с условиями индивидуального договора купли-продажи. Представленное изображение, цвет,
+            технические характеристики и комплектация автомобилей могут отличаться от реализуемого. Упоминаемое
+            оборудование может быть опциональным.<br>
+            Не является публичной офертой.
+          </p>
+        </div>
+
+        <p class="mt-6 text-xs/[17px]">Политика конфиденциальности</p>
+      </div>
+    </footer>
+</body>
+</html>
